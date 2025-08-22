@@ -1,0 +1,14 @@
+{
+  "name": "fear_and_greed",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "screenshot.js",
+  "scripts": {
+    "start": "node screenshot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "dotenv": "^17.2.1",
+    "playwright": "^1.40.0"
+  }
+}
